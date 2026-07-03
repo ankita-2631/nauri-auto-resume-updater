@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+*.log
+.venv/
+venv/
+naukri_updater.log
